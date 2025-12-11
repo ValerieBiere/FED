@@ -39,12 +39,12 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   https://www.benjerry.nl/
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
-  <img src="readme-images/homepage.jpg" width="375px" alt="omschrijving van de pagina">
+  Homepage  
+  <img src="readme-images/homepage" width="375px" alt="Homepage">
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Activisme pagina 
+  <img src="readme-images/actvisme" width="375px" alt="Activisme page">
  
 </details>
 
@@ -66,16 +66,6 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
 <details>
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
-
-  ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
-
-  ### dynamisch deel (bijv menu): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
-
-  ### wellicht nog een dynamisch deel (bijv filter): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
-
 </details>
 
 
@@ -88,26 +78,14 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor 1<sup>e</sup> voortgang</summary>
 
   ### Stand van zaken
-  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
+  Nou ik ging vooral mijn website annaliseren, waar een class moest waar ik het best een ul kon doen etc. ik ben in de laatste week van website geswitched omdat ik eerst de website https://gorillaz.com deed en naar ben&jerry's ben overgestapt. Dus er is niet heel veel aan screenshots enz.. Ik vond bij mijn eerste website het wel lastig om mijn 2e page te kiezen want die was er niet echt omdat die bijna identiek was met de homepage dus daar heb ik even een vraag over gesteld en toen was ik van plan om van een andere website de homepage te doen.
 
 
   ### Agenda voor meeting
   samen met je groepje opstellen
 
-  | student 1      | student 2          | student 3    | student 4        |
-  | ---            | ---                | ---          | ---              |
-  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
-  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
-  | ...            | ...                | ...          | ...              |
-
-
   ### Verslag van meeting
-  hier na afloop snel de uitkomsten van de meeting vastleggen
-
-  - punt 1
-  - punt 2
-  - nog een punt
-  - ...
+  Tijdens de meeting had ik een paar vragen over de opdracht zelf want het was me nog niet helemaal duidelijk, zoals mag ik nou echt geen classes of divs gebruiken en ik had ook een paar vragen over de structuur van mijn website zodat ik beter uit mijn html kwam. Ik was als eerste aan de beurd dus kon ik gelijk al mijn vragen stellen maar ik vond het ook handig om mee te luisteren bij andere hun vragen.
 
 </details>
 
@@ -121,26 +99,10 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor 2<sup>e</sup> voortgang</summary>
 
   ### Stand van zaken
-  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
-
-
-  ### Agenda voor meeting
-  samen met je groepje opstellen
-
-  | student 1      | student 2          | student 3    | student 4        |
-  | ---            | ---                | ---          | ---              |
-  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
-  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
-  | ...            | ...                | ...          | ...              |
-
+  Nou ik was hier klaar met de html, ik kwam er langzamerhand wel meer achter dat mijn website best wel lastig is en dat ik daar niet echt de skills voor had maar ik bleef nog wel doorgaan ik had een vraag over de classes en waar ik het best een class kon gebruiken
 
   ### Verslag van meeting
-  hier na afloop snel de uitkomsten van de meeting vastleggen
-
-  - punt 1
-  - punt 2
-  - nog een punt
-- ...
+  Ik vroeg waar in mijn website ik het best een class kon gebruiken toen kreeg ik te horen dat ik beter een id kon gebruiken, alleen daar heb ik niks mee gedaan...
 
 </details>
 
@@ -168,26 +130,10 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor 3<sup>e</sup> voortgang</summary>
 
   ### Stand van zaken
-  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
-
-
-  ### Agenda voor meeting
-  samen met je groepje opstellen
-
-  | student 1      | student 2          | student 3    | student 4        |
-  | ---            | ---                | ---          | ---              |
-  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
-  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
-  | ...            | ...                | ...          | ...              |
-
+  In deze week heb ik het opgegeven met mijn website en ben ik opnieuw begonnen met ben&jerry's wat mij veel beter verloopte ik had deze week tijdens het gesprek vragen over hoe ik een font in mijn code kon zetten.
 
   ### Verslag van meeting
-  hier na afloop snel de uitkomsten van de meeting vastleggen
-
-  - punt 1
-  - punt 2
-  - nog een punt
-  - ...
+Ik had dus een vraag hoe ik een font in mijn code kon zetten hierbij ben ik geholpen voor de rest luisterde ik mee met andere hun vragen maar er is niks bijzonders uitgekomen
 
 </details>
 
@@ -221,16 +167,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
 
 ## Bronnenlijst
-
-<details open>
-  <summary>continu bijhouden terwijl je werkt</summary>
-
-  Nb. Wees specifiek ('css-tricks' als bron is bijv. niet specifiek genoeg). 
-  Nb. ChatGpT en andere AI horen er ook bij.
-  Nb. Vermeld de bronnen ook in je code.
-
-  1. bron 1
-  2. bron 2
-  3. ...
+  1. https://mimo.org (Een soort duolingo voor code wat ervoor heeft gezorgd om mijn basis kennis van css weer heeft opgefrist
+  2. https://chatgpt.com (Toch wel chat ik heb chat vooral kleine vragen gesteld als ik een naam van een bepaalde tag niet meer wist vroeg ik dat even snel aan chat en ik liet hem soms ook een klein stukje tekst analyseren om te kijken wat ik fout heb gedaan)
+  3. https://gemini.google.com/app (Jaaa nog een AI... ik heb gemini ook vooral om kleine dingetjes gevraagd hoe bepaalde dingen heette of hij bepaalde dingen voor mijn kon uitrekenen bijv. van px naar rem)
+  4. Vassilis (Om mij te helpen met de font te vinden en ook met die voortgangsgesprekken)
+  5. David studentassistent (heeft mij vooral geholpen met mijn hamburgermenu en mijn <a></a> goed te zetten)
+  6. Anastasia Gudovic (heeft mij geholpen hoe ik de font in mijn code zet)
 
 </details>
